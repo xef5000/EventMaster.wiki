@@ -17,6 +17,7 @@ Admin events are when an admin spawns a meteorite at a designated location.
 Commands:
 - `/eventmaster event meteorite admin` Start an admin event at the block you are looking at
 
+
 **__Lists__**
 Lists are a key concept that allows you to create groups of spots where meteorite would land.
 
