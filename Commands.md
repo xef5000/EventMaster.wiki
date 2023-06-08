@@ -11,13 +11,15 @@ Commands are powerful ressources to managing the plugin.
 The meteorite event can send meteorites in specefied places for players to claim and get rewards. 
 Let's take a look at the key concepts
 
-**Admin Event**
+**__Admin Event__**
+
 Admin events are when an admin spawns a meteorite at a designated location.
 To start one at the block you are looking at, you can use the following command
 
 `/eventmaster event meteorite admin`
 
-**Lists**
+**__Lists__**
+
 Lists are a key concept that allows you to create groups of spots where meteorite would land.
 To create a list, you can use the following command
 
