@@ -12,6 +12,7 @@ The meteorite event can send meteorites in specefied places for players to claim
 Let's take a look at the key concepts
 
 **Admin Event**
+
 Admin events are when an admin spawns a meteorite at a designated location.
 To start one at the block you are looking at, you can use the following command
 `/eventmaster event meteorite admin`
