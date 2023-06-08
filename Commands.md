@@ -4,8 +4,8 @@ Commands are powerful ressources to managing the plugin.
 # Main command `/eventmaster`
 
 ## Subcommands
-- /eventmaster help `Displays the help menu`
-- /eventmaster event `Main command for managing events`
+- `/eventmaster help` Displays the help menu
+- `/eventmaster event` Main command for managing events
 
 ### Event - Meteorite `/eventmaster event meteorite`
 The meteorite event can send meteorites in specefied places for players to claim and get rewards. 
