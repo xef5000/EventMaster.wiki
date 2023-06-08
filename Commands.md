@@ -1,8 +1,6 @@
 # Commands
 Commands are powerful ressources to managing the plugin.
 
-***
-
 # Main command `/eventmaster`
 
 ## Subcommands
