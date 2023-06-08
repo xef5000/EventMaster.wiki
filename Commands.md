@@ -14,18 +14,13 @@ Let's take a look at the key concepts
 **__Admin Event__**
 
 Admin events are when an admin spawns a meteorite at a designated location.
-To start one at the block you are looking at, you can use the following command
-
-`/eventmaster event meteorite admin`
+Commands:
+- `/eventmaster event meteorite admin` Start an admin event at the block you are looking at
 
 **__Lists__**
 
 Lists are a key concept that allows you to create groups of spots where meteorite would land.
-To create a list, you can use the following command
-
-`/eventmaster event meteorite createlist <name>`
-
-To add a coordinate to the list, you can use the following command. This will add the block above you are looking at to the list
-
-`/eventmaster event meteorite list <name> add`
+Commands:
+- `/eventmaster event meteorite createlist <name>` Create a list
+- `/eventmaster event meteorite list <name> add` Add a coordinate to the list. This will add the block above you are looking at to the list
 
