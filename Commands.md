@@ -24,4 +24,7 @@ Lists are a key concept that allows you to create groups of spots where meteorit
 Commands:
 - `/eventmaster event meteorite createlist <name>` Create a list
 - `/eventmaster event meteorite list <name> add` Add a coordinate to the list. This will add the block above you are looking at to the list
-
+- `/eventmaster event meteorite list <name> delete` Permanently DELETE the list. This cannot be undone
+- `/eventmaster event meteorite list <name> remove` Remove a coordinate from the list from where you are looking at. Works the same as the add command
+- _(BETA)_ `/eventmaster event meteorite list <name> edit` Enter edit mode for that list. Must redo the command to exit it
+- `/eventmaster event meteorite lists` Gives the list of all existing lists
