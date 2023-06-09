@@ -26,4 +26,6 @@ Commands:
 - `/eventmaster event meteorite list <name> delete` Permanently DELETE the list. This cannot be undone
 - `/eventmaster event meteorite list <name> remove` Remove a coordinate from the list from where you are looking at. Works the same as the add command
 - _(BETA)_ `/eventmaster event meteorite list <name> edit` Enter edit mode for that list. Must redo the command to exit it
+- `/eventmaster event meteorite list <name> start` Gives the list of all existing lists
 - `/eventmaster event meteorite lists` Gives the list of all existing lists
+
