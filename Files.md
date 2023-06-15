@@ -1,3 +1,5 @@
+**TODO:** Add explanation for other files
+
 # Config
 Here is the current default config
 ```yaml
