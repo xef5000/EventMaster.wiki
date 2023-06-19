@@ -1,5 +1,7 @@
 **TODO:** Add explanation for other files
 
+The files on this page are organized by importance. The most important, the config, is first. The less important files will be at the end. You should still never delete a file you deem "unecessary".
+
 # Config
 Here is the current default config
 ```yaml
@@ -52,3 +54,20 @@ meteorite-lists: # List of all lists of meteorites
 | `meteorite-shockwave`     | Boolean: should meteorites make a shockwave when it crashes?                      |
 | `meteorite-fall`          | Boolean: should there be a falling animation for meteorites?                      |
 | `percent-land`            | Percentage chance that meteorites crash at every given location <br> of the list. |
+
+
+# Lists folder
+The `lists` folder contains every single list you create for the meteorite event. If you delete it, you loose every file that comes with it. By default you have the `ExampleList.json` file in it. You are free and even encouraged to delete it.
+
+Here is how it should be:
+```json
+[[-90,63,1],{"world":"world"},[-120,65,18],[-94,65,11]]
+```
+The `{"world":"world"}` gives the world of the list. It may not be at the very beginning, but it should be pretty close to it.
+All coordinates are stored in JsonArrays. You can obviously manually add coordinates to that list. The coordinates are where the meteorites will fall, on the exact block.
+
+# Data.json
+This file is dedicated to the meteorite event. It stores persistent values so that meteorites can persist through restarts of the server. I highly encourage you to NOT TOUCH IT.
+
+# Holograms.ser
+This file contains the encrypted information about holograms in the server associated with the plugin. It is VERY important that you do not edit it or delete it as it would certainly cause problems.
