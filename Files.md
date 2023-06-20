@@ -1,5 +1,3 @@
-**TODO:** Add explanation for other files
-
 The files on this page are organized by importance. The most important, the config, is first. The less important files will be at the end. You should still never delete a file you deem "unecessary".
 
 # Config
@@ -55,6 +53,16 @@ meteorite-lists: # List of all lists of meteorites
 | `meteorite-fall`          | Boolean: should there be a falling animation for meteorites?                      |
 | `percent-land`            | Percentage chance that meteorites crash at every given location <br> of the list. |
 
+# Lang.yml
+The lang.yml file is a file that lets you edit various messages sent by the plugin. If you want to change the prefix, please refer to the config.
+
+I will not explain what each of them do as they are pretty self-explanatory. Instead I will give a list of placeholders available to you.
+
+|**Field**|**Placeholders**|
+|-|-|
+|`meteorite-event-admin`|`%x` - x coord, `%y` - y coord, `%z` - z coord|
+|`meteorite-event-list`|`%list` - name of associated list|
+|`meteorite-claim`|`%list` - name of associated list|
 
 # Lists folder
 The `lists` folder contains every single list you create for the meteorite event. If you delete it, you loose every file that comes with it. By default you have the `ExampleList.json` file in it. You are free and even encouraged to delete it.
