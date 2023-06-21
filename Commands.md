@@ -5,19 +5,21 @@ Commands are powerful ressources to managing the plugin.
 
 - `/eventmaster help` Displays the help menu
 - `/eventmaster event` Main command for managing events
+- `/eventmaster reload` Reloads the `lang.yml` and `config.yml` files
 
 ### Event - Meteorite `/eventmaster event meteorite`
 The meteorite event can send meteorites in specefied places for players to claim and get rewards. 
 Let's take a look at the key concepts
 
-**__Admin Event__**
+#### Admin Event
 Admin events are when an admin spawns a meteorite at a designated location.
 
 _Commands:_
 - `/eventmaster event meteorite admin` Start an admin event at the block you are looking at
+- `/eventmaster event meteorite admin <list>` Start an admin event at the block you are looking at. It will copy the attributes (except percent) of given list
 
 
-**__Lists__**
+#### Lists
 Lists are a key concept that allows you to create groups of spots where meteorite would land.
 
 _Commands:_
