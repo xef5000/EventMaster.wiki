@@ -4,3 +4,5 @@ This is the wiki of the plugin _EventMaster_ by xef5000! You can find different 
 [[Commands|Commands]]
 
 [[Files|Files]]
+
+[[Permissions|Permissions]]
