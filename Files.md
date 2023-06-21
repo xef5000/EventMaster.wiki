@@ -25,6 +25,8 @@ meteorite-lists: # List of all lists of meteorites
     meteorite-shockwave: true
     meteorite-fall: true
     percent-land: 85 # What's the chance for a meteorite to land during an event at every spot
+    schedule: true # Should be on scheduler?
+    schedule-delay: 5 # Delay, in MINUTES, between each event
     loot:
       # - percent:amt:item
       # EXAMPLE 10:1-2:DIAMOND_ORE
@@ -52,6 +54,8 @@ meteorite-lists: # List of all lists of meteorites
 | `meteorite-shockwave`     | Boolean: should meteorites make a shockwave when it crashes?                      |
 | `meteorite-fall`          | Boolean: should there be a falling animation for meteorites?                      |
 | `percent-land`            | Percentage chance that meteorites crash at every given location <br> of the list. |
+| `schedule`                | Boolean: should the list be on a schedule? If yes, also add `schedule-delay`      |
+| `schedule-delay`          | Time in **minute** between each scheduled event                                   |
 
 # Lang.yml
 The lang.yml file is a file that lets you edit various messages sent by the plugin. If you want to change the prefix, please refer to the config.
